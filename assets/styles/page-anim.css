@@ -1,0 +1,245 @@
+/* Page Load Animations */
+@keyframes pageLoad {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Glowing lines background animation */
+@keyframes glowLine {
+    0% {
+        opacity: 0.3;
+        transform: translateY(0) scaleY(1);
+    }
+    50% {
+        opacity: 0.6;
+        transform: translateY(-10px) scaleY(1.1);
+    }
+    100% {
+        opacity: 0.3;
+        transform: translateY(0) scaleY(1);
+    }
+}
+
+/* Apply animations to elements */
+header {
+    animation: fadeIn 0.6s ease-out;
+}
+
+.home-text {
+    animation: scaleIn 1s ease-out 0.3s both;
+}
+
+.home-description {
+    animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+.home-contact-btn {
+    animation: fadeInUp 0.8s ease-out 0.9s both;
+}
+
+.nav-links li {
+    animation: fadeInDown 0.6s ease-out both;
+}
+
+.nav-links li:nth-child(1) { animation-delay: 0.1s; }
+.nav-links li:nth-child(2) { animation-delay: 0.2s; }
+.nav-links li:nth-child(3) { animation-delay: 0.3s; }
+.nav-links li:nth-child(4) { animation-delay: 0.4s; }
+.nav-links li:nth-child(5) { animation-delay: 0.5s; }
+
+.contact-btn {
+    animation: fadeInDown 0.6s ease-out 0.6s both;
+}
+
+.logo-text {
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* Page load animation */
+body {
+    animation: pageLoad 0.5s ease-out;
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 200px;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+/* Smooth scroll with CSS animation */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* About section animations */
+.about-section {
+    animation: fadeInUp 1s ease-out both;
+}
+
+.section-title {
+    animation: scaleIn 0.8s ease-out 0.2s both;
+}
+
+.about-description {
+    animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.about-team-btn {
+    animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+/* Team section animations */
+.team-title {
+    animation: scaleIn 0.8s ease-out 0.2s both;
+}
+
+.team-members-container .team-member:nth-child(1) {
+    animation: slideInRight 0.8s ease-out 0.4s both;
+}
+
+.team-members-container .team-member:nth-child(2) {
+    animation: slideInRight 0.8s ease-out 0.6s both;
+}
+
+.team-members-container .team-member:nth-child(3) {
+    animation: slideInRight 0.8s ease-out 0.8s both;
+}
+
+.team-contact-btn {
+    animation: fadeInUp 0.8s ease-out 1s both;
+}
+
+/* Pricing section animations */
+.price-title {
+    animation: scaleIn 0.8s ease-out 0.2s both;
+}
+
+.price-card:nth-child(1) {
+    animation: fadeInUp 0.8s ease-out 0.3s both;
+}
+
+.price-card:nth-child(2) {
+    animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.price-card:nth-child(3) {
+    animation: fadeInUp 0.8s ease-out 0.5s both;
+}
+
+.price-card:nth-child(4) {
+    animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+.price-card:nth-child(5) {
+    animation: fadeInUp 0.8s ease-out 0.7s both;
+}
+
+/* Contact section animations */
+.contact-title {
+    animation: scaleIn 0.8s ease-out 0.2s both;
+}
+
+.contact-description {
+    animation: fadeInUp 0.8s ease-out 0.3s both;
+}
+
+.contact-info-item:nth-child(1) {
+    animation: slideInRight 0.8s ease-out 0.4s both;
+}
+
+.contact-info-item:nth-child(2) {
+    animation: slideInRight 0.8s ease-out 0.5s both;
+}
+
+.contact-info-item:nth-child(3) {
+    animation: slideInRight 0.8s ease-out 0.6s both;
+}
+
+.contact-form {
+    animation: fadeInUp 0.8s ease-out 0.5s both;
+}
+
+/* Footer animations */
+footer {
+    animation: fadeInUp 0.8s ease-out both;
+}
+
+/* Smooth scroll behavior */
+
+
+/* Cursor glow effect */
+body::after {
+    content: '';
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(173, 100, 232, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
