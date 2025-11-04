@@ -30,6 +30,9 @@ document.addEventListener('DOMContentLoaded', function() {
         setTimeout(() => {
             cookieBanner.classList.add('show');
         }, 1000);
+    } else {
+        // Hide banner completely if user has already given consent
+        cookieBanner.style.display = 'none';
     }
     
     // Accept cookies
